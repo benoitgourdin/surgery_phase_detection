@@ -1,0 +1,4 @@
+name: TeCNO
+channels:
+  - conda-forge
+prefix: /Users/gourdin.b/anaconda3/envs/TeCNO

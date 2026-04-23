@@ -1,0 +1,11 @@
+lightning
+torchvision
+pandas
+scikit-learn
+opencv-python
+ConfigArgParse
+torchinfo
+pycm
+albumentations
+torchmetrics
+tensorboard

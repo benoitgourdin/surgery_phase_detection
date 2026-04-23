@@ -1,0 +1,26 @@
+module : cnn.feature_extraction.FeatureExtraction
+model : cnn.TwoHeadResNet50Model
+data_root : /home/guests/shared/phase_detection
+dataset : peeling_feature_extract.PeelingFeatureExtract
+out_features : 1
+input_height : 250
+input_width : 250 #224
+batch_size : 1000
+fps_sampling : 1
+fps_sampling_test : 1
+learning_rate : 0.0005
+dataset_mode : img_multilabel
+early_stopping_metric : val_acc_phase
+pretrained : True
+save_top_k : 1
+max_epochs : 15 # 30
+min_epochs : 6 # 20
+num_tasks : 1 #2
+num_sanity_val_steps : 4
+test_extract : False
+#accelerator: ddp_spawn
+log_every_n_steps: 1
+num_workers : 8
+gpus : 1 # all available -1
+#resume_from_checkpoint : logs/201103-000243_FeatureExtraction_Cholec80FeatureExtract_cnn_TwoHeadResNet50Model/checkpoints/201103-000243_FeatureExtraction_Cholec80FeatureExtract_cnn_TwoHeadResNet50Model-epoch=10-val_acc_phase=0.83.ckpt
+
